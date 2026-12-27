@@ -5,7 +5,7 @@ import os
 
 # Presumptive thanks keeps it warm; the punch lands on the final word.
 TEXT = (
-    "Dearest colleagues, with heartfelt thanks for wiping your splatters: "
+    "Dearest colleagues, heartfelt thanks for wiping up the microwave splatters: "
     "the next person's oatmeal would love to taste like oatmeal, not your Tuesday."
 )
 
